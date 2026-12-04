@@ -1,0 +1,20 @@
+Dec  1 09:58:01 myserver sshd[1021]: Accepted password for eyad from 10.0.0.5 port 51010 ssh2
+Dec  1 10:14:50 myserver sshd[1101]: Failed password for invalid user admin from 203.0.113.50 port 55001 ssh2
+Dec  1 10:14:55 myserver sshd[1102]: Failed password for invalid user admin from 203.0.113.50 port 55002 ssh2
+Dec  1 10:15:01 myserver sshd[1103]: Failed password for invalid user root from 203.0.113.50 port 55003 ssh2
+Dec  1 10:15:07 myserver sshd[1104]: Failed password for invalid user root from 203.0.113.50 port 55004 ssh2
+Dec  1 10:15:12 myserver sshd[1105]: Failed password for invalid user test from 203.0.113.50 port 55005 ssh2
+Dec  1 10:15:18 myserver sshd[1106]: Failed password for invalid user test from 203.0.113.50 port 55006 ssh2
+Dec  1 10:15:24 myserver sshd[1107]: Failed password for invalid user guest from 203.0.113.50 port 55007 ssh2
+Dec  1 10:15:30 myserver sshd[1108]: Failed password for invalid user guest from 203.0.113.50 port 55008 ssh2
+Dec  1 10:20:00 myserver sshd[1150]: Accepted password for maria from 10.0.0.9 port 51055 ssh2
+Dec  1 11:02:10 myserver sshd[1201]: Failed password for user1 from 198.51.100.20 port 55100 ssh2
+Dec  1 12:40:33 myserver sshd[1245]: Failed password for user1 from 198.51.100.20 port 55140 ssh2
+Dec  1 14:05:12 myserver sshd[1301]: Failed password for user1 from 198.51.100.20 port 55200 ssh2
+Dec  1 14:30:00 myserver sshd[1320]: Accepted password for user1 from 198.51.100.20 port 55210 ssh2
+Dec  1 15:00:00 myserver sshd[1400]: Accepted password for eyad from 10.0.0.5 port 51200 ssh2
+Dec  1 18:22:01 myserver sshd[1501]: Failed password for invalid user oracle from 192.0.2.77 port 55300 ssh2
+Dec  1 18:22:05 myserver sshd[1502]: Failed password for invalid user oracle from 192.0.2.77 port 55301 ssh2
+Dec  1 18:22:09 myserver sshd[1503]: Failed password for invalid user postgres from 192.0.2.77 port 55302 ssh2
+Dec  1 18:22:13 myserver sshd[1504]: Failed password for invalid user postgres from 192.0.2.77 port 55303 ssh2
+Dec  1 18:22:17 myserver sshd[1505]: Failed password for invalid user mysql from 192.0.2.77 port 55304 ssh2
